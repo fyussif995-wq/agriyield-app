@@ -1,0 +1,16 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+# secrets: never commit these
+.env
+.streamlit/secrets.toml
+# the 93 MB dataset is not committed
+data/raw_data/*
+data/processed_data/*
+!data/raw_data/.gitkeep
+!data/processed_data/.gitkeep
+# models: old pickle files are ignored; the portable model_bundle.json IS committed so the app can be hosted
+models/*.joblib
+.DS_Store
+Thumbs.db

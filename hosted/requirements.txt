@@ -1,0 +1,10 @@
+streamlit>=1.50
+pandas
+numpy
+scikit-learn
+lightgbm
+matplotlib
+reportlab
+requests
+python-dotenv
+khaya>=0.2
